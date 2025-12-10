@@ -1,0 +1,37 @@
+{
+  "description": "Website accessibility widget for improving WCAG, ADA, EAA compliance!",
+  "workspaces": [
+    "frontend"
+  ],
+  "devDependencies": {
+    "@swell/app-types": "^1.0.5"
+  },
+  "name": "swell_all_in_one_accessibility",
+  "scripts": {},
+  "version": "1.0.0",
+  "keywords": [
+    "swell",
+    "swell-plugin",
+    "swell.is",
+    "cms",
+    "headless",
+    "gui",
+    "admin",
+    "All in One Accessibility",
+    "ADA",
+    "All in One Accessibility swell",
+    "All in One Accessibility javascript",
+    "swell Plugin All in One Accessibility",
+    "swell-plugin-all-in-one-accessibility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skynettechnologies/swell_all_in_one_accessibility"
+  },
+  "bugs": {
+    "url": "https://github.com/skynettechnologies/swell_all_in_one_accessibility/issues"
+  },
+  "homepage": "https://github.com/skynettechnologies/swell_all_in_one_accessibility#readme",
+  "license": "MIT",
+  "author": "Skynet Technologies USA LLC <developer3@skynettechnologies.com>"
+}

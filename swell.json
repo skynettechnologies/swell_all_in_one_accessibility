@@ -1,0 +1,8 @@
+{
+  "description": "Website accessibility widget for improving WCAG, ADA, EAA compliance!",
+  "id": "swell_all_in_one_accessibility",
+  "name": "All in One Accessibility",
+  "type": "admin",
+  "version": "1.0.0",
+  "permissions": []
+}

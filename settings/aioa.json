@@ -1,0 +1,142 @@
+{
+  "label": "All in One Accessibility",
+  "description": "An AI-based accessibility widget that helps websites meet WCAG 2.0, 2.1, 2.2, ADA, EAA, and other global compliance standards. It improves digital accessibility for users who are Blind, Visually Impaired, Motor Impaired, Color Blind, Dyslexic, and more—including those with cognitive, learning, or neurological conditions.",
+   "fields": [
+     {
+      "id": "trial_subscription",
+      "label": "Start 10 Days Free Trial : https://ada.skynettechnologies.us/trial-subscription",
+      "type": "text",
+      "readonly": true
+    },
+    {
+      "id": "widget_color_code",
+      "label": "Widget Color",
+      "type": "color"
+    },
+
+    {
+      "id": "widget_size",
+      "label": "Widget Size",
+      "type": "select",
+      "options": [
+        { "label": "Regular Size", "value": "regular" },
+        { "label": "Over Size", "value": "oversize" }
+      ]
+    },
+
+    {
+      "id": "widget_position",
+      "label": "Widget Position",
+      "type": "select",
+      "options": [
+        { "label": "Top Left", "value": "top_left" },
+        { "label": "Top Center", "value": "top_center" },
+        { "label": "Top Right", "value": "top_right" },
+        { "label": "Middle Left", "value": "middle_left" },
+        { "label": "Middle Right", "value": "middle_right" },
+        { "label": "Bottom Left", "value": "bottom_left" },
+        { "label": "Bottom Center", "value": "bottom_center" },
+        { "label": "Bottom Right", "value": "bottom_right" }
+      ]
+    },
+
+    {
+      "id": "widget_icon_type",
+      "label": "Widget Icon Type",
+      "type": "select",
+      "options": [
+        { "label": "Icon 1", "value": "icon_1", "image": "/icons/icon1.png" },
+        { "label": "Icon 2", "value": "icon_2", "image": "/icons/icon2.png" },
+        { "label": "Icon 3", "value": "icon_3", "image": "/icons/icon3.png" },
+        { "label": "Icon 4", "value": "icon_4", "image": "/icons/icon4.png" },
+        { "label": "Icon 5", "value": "icon_5", "image": "/icons/icon5.png" },
+        { "label": "Icon 6", "value": "icon_6", "image": "/icons/icon6.png" },
+        { "label": "Icon 7", "value": "icon_7", "image": "/icons/icon7.png" },
+        { "label": "Icon 8", "value": "icon_8", "image": "/icons/icon8.png" },
+        { "label": "Icon 9", "value": "icon_9", "image": "/icons/icon9.png" },
+        { "label": "Icon 10", "value": "icon_10", "image": "/icons/icon10.png" },
+        { "label": "Icon 11", "value": "icon_11", "image": "/icons/icon11.png" },
+        { "label": "Icon 12", "value": "icon_12", "image": "/icons/icon12.png" },
+        { "label": "Icon 13", "value": "icon_13", "image": "/icons/icon13.png" },
+        { "label": "Icon 14", "value": "icon_14", "image": "/icons/icon14.png" },
+        { "label": "Icon 15", "value": "icon_15", "image": "/icons/icon15.png" },
+        { "label": "Icon 16", "value": "icon_16", "image": "/icons/icon16.png" },
+        { "label": "Icon 17", "value": "icon_17", "image": "/icons/icon17.png" },
+        { "label": "Icon 18", "value": "icon_18", "image": "/icons/icon18.png" },
+        { "label": "Icon 19", "value": "icon_19", "image": "/icons/icon19.png" },
+        { "label": "Icon 20", "value": "icon_20", "image": "/icons/icon20.png" },
+        { "label": "Icon 21", "value": "icon_21", "image": "/icons/icon21.png" },
+        { "label": "Icon 22", "value": "icon_22", "image": "/icons/icon22.png" },
+        { "label": "Icon 23", "value": "icon_23", "image": "/icons/icon23.png" },
+        { "label": "Icon 24", "value": "icon_24", "image": "/icons/icon24.png" },
+        { "label": "Icon 25", "value": "icon_25", "image": "/icons/icon25.png" },
+        { "label": "Icon 26", "value": "icon_26", "image": "/icons/icon26.png" },
+        { "label": "Icon 27", "value": "icon_27", "image": "/icons/icon27.png" },
+        { "label": "Icon 28", "value": "icon_28", "image": "/icons/icon28.png" },
+        { "label": "Icon 29", "value": "icon_29", "image": "/icons/icon29.png" }
+      ]
+    },
+
+    {
+      "id": "widget_icon_size",
+      "label": "Widget Icon Size",
+      "type": "select",
+      "options": [
+        { "label": "Big Icon", "value": "aioa-big-icon", "image": "/sizes/75.png" },
+        { "label": "Medium Icon", "value": "aioa-medium-icon", "image": "/sizes/65.png" },
+        { "label": "Default Icon", "value": "aioa-default-icon", "image": "/sizes/55.png" },
+        { "label": "Small Icon", "value": "aioa-small-icon", "image": "/sizes/45.png" },
+        { "label": "Extra Small Icon", "value": "aioa-extra-small-icon", "image": "/sizes/35.png" }
+      ]
+    },
+    {
+      "id": "is_widget_custom_position",
+      "label": "Enable Custom Position",
+      "type": "toggle",
+      "default": false
+    },
+
+    {
+      "id": "widget_position_left",
+      "label": "Left (0-250)",
+      "type": "number",
+      "min": 0,
+      "max": 250
+    },
+    {
+      "id": "widget_position_right",
+      "label": "Right (0-250)",
+      "type": "number",
+      "min": 0,
+      "max": 250
+    },
+    {
+      "id": "widget_position_top",
+      "label": "Top (0-250)",
+      "type": "number",
+      "min": 0,
+      "max": 250
+    },
+    {
+      "id": "widget_position_bottom",
+      "label": "Bottom (0-250)",
+      "type": "number",
+      "min": 0,
+      "max": 250
+    },
+
+    {
+      "id": "is_widget_custom_size",
+      "label": "Enable Custom Icon Size",
+      "type": "toggle",
+      "default": false
+    },
+    {
+      "id": "widget_icon_size_custom",
+      "label": "Custom Icon Size",
+      "type": "number",
+      "min": 10,
+      "max": 200
+    }
+  ]
+}
